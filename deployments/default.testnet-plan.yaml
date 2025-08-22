@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: Delegation_System
+            expected-sender: STJCZD5N61M678Q43WF7J24TX23DFF9GFM912H56
+            cost: 2350
+            path: "contracts\\Delegation_System.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
